@@ -171,4 +171,8 @@
 |  |
 | ------- |
 | [0334-increasing-triplet-subsequence](https://github.com/Chaitanya-G15/Leetcode_DSA/tree/master/0334-increasing-triplet-subsequence) |
+## Database
+|  |
+| ------- |
+| [0176-second-highest-salary](https://github.com/Chaitanya-G15/Leetcode_DSA/tree/master/0176-second-highest-salary) |
 <!---LeetCode Topics End-->
