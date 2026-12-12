@@ -22,6 +22,7 @@
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/Chaitanya-G15/Leetcode_DSA/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
 | [1004-max-consecutive-ones-iii](https://github.com/Chaitanya-G15/Leetcode_DSA/tree/master/1004-max-consecutive-ones-iii) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/Chaitanya-G15/Leetcode_DSA/tree/master/1431-kids-with-the-greatest-number-of-candies) |
+| [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/Chaitanya-G15/Leetcode_DSA/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/Chaitanya-G15/Leetcode_DSA/tree/master/1679-max-number-of-k-sum-pairs) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/Chaitanya-G15/Leetcode_DSA/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 ## Hash Table
@@ -42,6 +43,7 @@
 | ------- |
 | [0070-climbing-stairs](https://github.com/Chaitanya-G15/Leetcode_DSA/tree/master/0070-climbing-stairs) |
 | [0338-counting-bits](https://github.com/Chaitanya-G15/Leetcode_DSA/tree/master/0338-counting-bits) |
+| [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/Chaitanya-G15/Leetcode_DSA/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -146,6 +148,7 @@
 | [0594-longest-harmonious-subsequence](https://github.com/Chaitanya-G15/Leetcode_DSA/tree/master/0594-longest-harmonious-subsequence) |
 | [1004-max-consecutive-ones-iii](https://github.com/Chaitanya-G15/Leetcode_DSA/tree/master/1004-max-consecutive-ones-iii) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Chaitanya-G15/Leetcode_DSA/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
+| [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/Chaitanya-G15/Leetcode_DSA/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 ## Binary Search
 |  |
 | ------- |
