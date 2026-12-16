@@ -25,6 +25,7 @@
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/Chaitanya-G15/Leetcode_DSA/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/Chaitanya-G15/Leetcode_DSA/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/Chaitanya-G15/Leetcode_DSA/tree/master/1679-max-number-of-k-sum-pairs) |
+| [2215-find-the-difference-of-two-arrays](https://github.com/Chaitanya-G15/Leetcode_DSA/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/Chaitanya-G15/Leetcode_DSA/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 ## Hash Table
 |  |
@@ -39,6 +40,7 @@
 | [0767-reorganize-string](https://github.com/Chaitanya-G15/Leetcode_DSA/tree/master/0767-reorganize-string) |
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/Chaitanya-G15/Leetcode_DSA/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/Chaitanya-G15/Leetcode_DSA/tree/master/1679-max-number-of-k-sum-pairs) |
+| [2215-find-the-difference-of-two-arrays](https://github.com/Chaitanya-G15/Leetcode_DSA/tree/master/2215-find-the-difference-of-two-arrays) |
 ## Dynamic Programming
 |  |
 | ------- |
