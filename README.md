@@ -206,5 +206,6 @@
 | [0586-customer-placing-the-largest-number-of-orders](https://github.com/Chaitanya-G15/Leetcode_DSA/tree/master/0586-customer-placing-the-largest-number-of-orders) |
 | [0595-big-countries](https://github.com/Chaitanya-G15/Leetcode_DSA/tree/master/0595-big-countries) |
 | [0596-classes-with-at-least-5-students](https://github.com/Chaitanya-G15/Leetcode_DSA/tree/master/0596-classes-with-at-least-5-students) |
+| [1148-article-views-i](https://github.com/Chaitanya-G15/Leetcode_DSA/tree/master/1148-article-views-i) |
 | [1757-recyclable-and-low-fat-products](https://github.com/Chaitanya-G15/Leetcode_DSA/tree/master/1757-recyclable-and-low-fat-products) |
 <!---LeetCode Topics End-->
