@@ -30,6 +30,7 @@
 | [1679-max-number-of-k-sum-pairs](https://github.com/Chaitanya-G15/Leetcode_DSA/tree/master/1679-max-number-of-k-sum-pairs) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/Chaitanya-G15/Leetcode_DSA/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/Chaitanya-G15/Leetcode_DSA/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
+| [3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i](https://github.com/Chaitanya-G15/Leetcode_DSA/tree/master/3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i) |
 ## Hash Table
 |  |
 | ------- |
@@ -58,6 +59,7 @@
 | [0191-number-of-1-bits](https://github.com/Chaitanya-G15/Leetcode_DSA/tree/master/0191-number-of-1-bits) |
 | [0260-single-number-iii](https://github.com/Chaitanya-G15/Leetcode_DSA/tree/master/0260-single-number-iii) |
 | [0338-counting-bits](https://github.com/Chaitanya-G15/Leetcode_DSA/tree/master/0338-counting-bits) |
+| [3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i](https://github.com/Chaitanya-G15/Leetcode_DSA/tree/master/3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i) |
 ## Math
 |  |
 | ------- |
@@ -135,6 +137,7 @@
 | [0930-binary-subarrays-with-sum](https://github.com/Chaitanya-G15/Leetcode_DSA/tree/master/0930-binary-subarrays-with-sum) |
 | [1004-max-consecutive-ones-iii](https://github.com/Chaitanya-G15/Leetcode_DSA/tree/master/1004-max-consecutive-ones-iii) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Chaitanya-G15/Leetcode_DSA/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
+| [3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i](https://github.com/Chaitanya-G15/Leetcode_DSA/tree/master/3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i) |
 ## Linked List
 |  |
 | ------- |
@@ -163,6 +166,7 @@
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Chaitanya-G15/Leetcode_DSA/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Chaitanya-G15/Leetcode_DSA/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/Chaitanya-G15/Leetcode_DSA/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
+| [3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i](https://github.com/Chaitanya-G15/Leetcode_DSA/tree/master/3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i) |
 ## Binary Search
 |  |
 | ------- |
@@ -216,4 +220,8 @@
 | [1581-customer-who-visited-but-did-not-make-any-transactions](https://github.com/Chaitanya-G15/Leetcode_DSA/tree/master/1581-customer-who-visited-but-did-not-make-any-transactions) |
 | [1683-invalid-tweets](https://github.com/Chaitanya-G15/Leetcode_DSA/tree/master/1683-invalid-tweets) |
 | [1757-recyclable-and-low-fat-products](https://github.com/Chaitanya-G15/Leetcode_DSA/tree/master/1757-recyclable-and-low-fat-products) |
+## Queue
+|  |
+| ------- |
+| [3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i](https://github.com/Chaitanya-G15/Leetcode_DSA/tree/master/3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i) |
 <!---LeetCode Topics End-->
