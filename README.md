@@ -47,6 +47,7 @@
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/Chaitanya-G15/Leetcode_DSA/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
 | [0930-binary-subarrays-with-sum](https://github.com/Chaitanya-G15/Leetcode_DSA/tree/master/0930-binary-subarrays-with-sum) |
 | [1207-unique-number-of-occurrences](https://github.com/Chaitanya-G15/Leetcode_DSA/tree/master/1207-unique-number-of-occurrences) |
+| [1358-number-of-substrings-containing-all-three-characters](https://github.com/Chaitanya-G15/Leetcode_DSA/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/Chaitanya-G15/Leetcode_DSA/tree/master/1679-max-number-of-k-sum-pairs) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/Chaitanya-G15/Leetcode_DSA/tree/master/2215-find-the-difference-of-two-arrays) |
 ## Dynamic Programming
@@ -88,6 +89,7 @@
 | [0443-string-compression](https://github.com/Chaitanya-G15/Leetcode_DSA/tree/master/0443-string-compression) |
 | [0680-valid-palindrome-ii](https://github.com/Chaitanya-G15/Leetcode_DSA/tree/master/0680-valid-palindrome-ii) |
 | [0767-reorganize-string](https://github.com/Chaitanya-G15/Leetcode_DSA/tree/master/0767-reorganize-string) |
+| [1358-number-of-substrings-containing-all-three-characters](https://github.com/Chaitanya-G15/Leetcode_DSA/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Chaitanya-G15/Leetcode_DSA/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1768-merge-strings-alternately](https://github.com/Chaitanya-G15/Leetcode_DSA/tree/master/1768-merge-strings-alternately) |
 | [1844-replace-all-digits-with-characters](https://github.com/Chaitanya-G15/Leetcode_DSA/tree/master/1844-replace-all-digits-with-characters) |
@@ -167,6 +169,7 @@
 | [0594-longest-harmonious-subsequence](https://github.com/Chaitanya-G15/Leetcode_DSA/tree/master/0594-longest-harmonious-subsequence) |
 | [0930-binary-subarrays-with-sum](https://github.com/Chaitanya-G15/Leetcode_DSA/tree/master/0930-binary-subarrays-with-sum) |
 | [1004-max-consecutive-ones-iii](https://github.com/Chaitanya-G15/Leetcode_DSA/tree/master/1004-max-consecutive-ones-iii) |
+| [1358-number-of-substrings-containing-all-three-characters](https://github.com/Chaitanya-G15/Leetcode_DSA/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Chaitanya-G15/Leetcode_DSA/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Chaitanya-G15/Leetcode_DSA/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/Chaitanya-G15/Leetcode_DSA/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
