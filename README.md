@@ -21,6 +21,7 @@
 | [0594-longest-harmonious-subsequence](https://github.com/Chaitanya-G15/Leetcode_DSA/tree/master/0594-longest-harmonious-subsequence) |
 | [0605-can-place-flowers](https://github.com/Chaitanya-G15/Leetcode_DSA/tree/master/0605-can-place-flowers) |
 | [0724-find-pivot-index](https://github.com/Chaitanya-G15/Leetcode_DSA/tree/master/0724-find-pivot-index) |
+| [0735-asteroid-collision](https://github.com/Chaitanya-G15/Leetcode_DSA/tree/master/0735-asteroid-collision) |
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/Chaitanya-G15/Leetcode_DSA/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
 | [0930-binary-subarrays-with-sum](https://github.com/Chaitanya-G15/Leetcode_DSA/tree/master/0930-binary-subarrays-with-sum) |
 | [1004-max-consecutive-ones-iii](https://github.com/Chaitanya-G15/Leetcode_DSA/tree/master/1004-max-consecutive-ones-iii) |
@@ -189,6 +190,7 @@
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/Chaitanya-G15/Leetcode_DSA/tree/master/0258-add-digits) |
+| [0735-asteroid-collision](https://github.com/Chaitanya-G15/Leetcode_DSA/tree/master/0735-asteroid-collision) |
 ## Quickselect
 |  |
 | ------- |
@@ -240,4 +242,8 @@
 |  |
 | ------- |
 | [0523-continuous-subarray-sum](https://github.com/Chaitanya-G15/Leetcode_DSA/tree/master/0523-continuous-subarray-sum) |
+## Stack
+|  |
+| ------- |
+| [0735-asteroid-collision](https://github.com/Chaitanya-G15/Leetcode_DSA/tree/master/0735-asteroid-collision) |
 <!---LeetCode Topics End-->
