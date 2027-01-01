@@ -183,6 +183,7 @@
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/Chaitanya-G15/Leetcode_DSA/tree/master/0033-search-in-rotated-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Chaitanya-G15/Leetcode_DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0278-first-bad-version](https://github.com/Chaitanya-G15/Leetcode_DSA/tree/master/0278-first-bad-version) |
 | [0374-guess-number-higher-or-lower](https://github.com/Chaitanya-G15/Leetcode_DSA/tree/master/0374-guess-number-higher-or-lower) |
 | [1004-max-consecutive-ones-iii](https://github.com/Chaitanya-G15/Leetcode_DSA/tree/master/1004-max-consecutive-ones-iii) |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/Chaitanya-G15/Leetcode_DSA/tree/master/2300-successful-pairs-of-spells-and-potions) |
@@ -254,5 +255,6 @@
 ## Interactive
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/Chaitanya-G15/Leetcode_DSA/tree/master/0278-first-bad-version) |
 | [0374-guess-number-higher-or-lower](https://github.com/Chaitanya-G15/Leetcode_DSA/tree/master/0374-guess-number-higher-or-lower) |
 <!---LeetCode Topics End-->
