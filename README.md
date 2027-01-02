@@ -51,6 +51,7 @@
 | [1207-unique-number-of-occurrences](https://github.com/Chaitanya-G15/Leetcode_DSA/tree/master/1207-unique-number-of-occurrences) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Chaitanya-G15/Leetcode_DSA/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/Chaitanya-G15/Leetcode_DSA/tree/master/1679-max-number-of-k-sum-pairs) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Chaitanya-G15/Leetcode_DSA/tree/master/1796-second-largest-digit-in-a-string) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/Chaitanya-G15/Leetcode_DSA/tree/master/2215-find-the-difference-of-two-arrays) |
 ## Dynamic Programming
 |  |
@@ -94,6 +95,7 @@
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Chaitanya-G15/Leetcode_DSA/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Chaitanya-G15/Leetcode_DSA/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1768-merge-strings-alternately](https://github.com/Chaitanya-G15/Leetcode_DSA/tree/master/1768-merge-strings-alternately) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Chaitanya-G15/Leetcode_DSA/tree/master/1796-second-largest-digit-in-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/Chaitanya-G15/Leetcode_DSA/tree/master/1844-replace-all-digits-with-characters) |
 | [2486-append-characters-to-string-to-make-subsequence](https://github.com/Chaitanya-G15/Leetcode_DSA/tree/master/2486-append-characters-to-string-to-make-subsequence) |
 | [3136-valid-word](https://github.com/Chaitanya-G15/Leetcode_DSA/tree/master/3136-valid-word) |
